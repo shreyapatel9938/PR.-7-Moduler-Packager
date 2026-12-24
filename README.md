@@ -17,41 +17,41 @@ identifiers (UUID), file handling and module exploration with `dir()`.
 ### Main Menu
 
 
-| 1 | Datetime and Time Operations |
-| 2 | Mathematical Operations |
-| 3 | Random Data Generation |
-| 4 | Generate Unique Identifiers (UUID) |
-| 5 | File Operations |
-| 6 | Explore Module Attributes using `dir()` |
-| 7 | Exit |
+- Datetime and Time Operations.
+- Mathematical Operations.
+- Random Data Generation.
+- Generate Unique Identifiers (UUID).
+- File Operations.
+- Explore Module Attributes using `dir()`.
+- Exit.
 
 ### 1. Datetime and Time Operations
 
-| 1 | Shows current date and time | `2025-01-04 10:15:30` |
-| 2 | Days between two dates | `2024-12-25` and `2025-01-04` gives `10 days` |
-| 3 | Formats a date as DD/MM/YYYY | `2025-01-04` gives `04/01/2025` |
-| 4 | Stopwatch: press Enter to start, Enter to stop | `Stopwatch Time: 3.42 seconds` |
-| 5 | Countdown timer in seconds | counts down and prints `Time's up!` |
-| 6 | Back to Main Menu | |
+- Shows current date and time.
+- Calculates the number of days between two dates.
+- Formats a date as DD/MM/YYYY.
+- Stopwatch: Press Enter to start and Enter again to stop.
+- Countdown timer in seconds.
+- Back to Main Menu.
 
 ### 2. Mathematical Operations
 
-| 1 | Factorial of a whole number (example: `5` gives `120`) |
-| 2 | Compound interest (example: 1000, 5%, 2 years gives `102.50`) |
-| 3 | Sin, Cos and Tan of an angle in degrees |
-| 4 | Area of a circle, rectangle or triangle |
-| 5 | Logarithm (base 10) of a number greater than 0 |
-| 6 | Back to Main Menu |
+- Calculates the factorial of a whole number.
+- Calculates compound interest.
+- Calculates Sin, Cos and Tan of an angle in degrees.
+- Calculates the area of a circle, rectangle or triangle.
+- Calculates the logarithm (base 10) of a number greater than 0.
+- Back to Main Menu.
 
 ### 3. Random Data Generation
 
-| 1 | Random number between a lowest and highest value |
-| 2 | Random list of numbers |
-| 3 | Random password of the length you choose |
-| 4 | Random 6-digit OTP |
-| 5 | Random sampling: picks names from a dataset |
-| 6 | Dice game: you and the computer each roll a die, the higher number wins |
-| 7 | Back to Main Menu |
+- Generates a random number between a lowest and highest value.
+- Generates a random list of numbers.
+- Generates a random password of the chosen length.
+- Generates a random 6-digit OTP.
+- Performs random sampling by picking names from a dataset.
+- Dice game: You and the computer each roll a die, and the higher number wins.
+- Back to Main Menu.
 
 ### 4. Generate Unique Identifiers (UUID)
 
@@ -60,11 +60,11 @@ The ID is also saved in `toolkit_log.txt`.
 
 ### 5. File Operations
 
-| 1 | Create a new file |
-| 2 | Write to a file (replaces old content) |
-| 3 | Read from a file |
-| 4 | Append to a file (adds to the end) |
-| 5 | Back to Main Menu |
+- Creates a new file.
+- Writes content to a file (replaces old content).
+- Reads content from a file.
+- Appends content to a file (adds to the end).
+- Back to Main Menu.
 
 ### 6. Explore Module Attributes
 
