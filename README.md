@@ -70,3 +70,15 @@ The ID is also saved in `toolkit_log.txt`.
 
 Type the name of any module (for example `math`, `random` or `uuid`) and the
 program shows all of its attributes using `dir()`.
+
+### Output:
+
+![screenshot 1](1.png)
+![screenshot 2](2.png)
+![screenshot 3](3.png)
+![screenshot 4](4.png)
+![screenshot 5](5.png)
+![screenshot 6](6.png)
+![screenshot 7](7.png)
+![screenshot 8](8.png)
+![screenshot 9](9.png)
